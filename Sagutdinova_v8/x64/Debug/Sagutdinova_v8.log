@@ -1,0 +1,3 @@
+﻿  Sagutdinova_v8.cpp
+C:\Users\st312-12\Desktop\Сагутдинова\Sagutdinova_v8\Sagutdinova_v8\Sagutdinova_v8.cpp(17,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Sagutdinova_v8.vcxproj -> C:\Users\st312-12\Desktop\Сагутдинова\Sagutdinova_v8\x64\Debug\Sagutdinova_v8.exe
